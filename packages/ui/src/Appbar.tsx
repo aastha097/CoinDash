@@ -14,8 +14,8 @@ export const Appbar = ({
     onSignin,
     onSignout
 }: AppbarProps) => {
-    return <div className="flex justify-between border-b px-4 border-slate-300">
-        <div className="text-lg flex flex-col justify-center">
+    return <div className="flex justify-between border-b px-4 border-[#5a4390] bg-[#6a51a6]">
+        <div className="text-xl font-bold tracking-tight text-white flex flex-col justify-center">
             Zippay
         </div>
         <div className="flex flex-col justify-center pt-2">
